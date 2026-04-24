@@ -2,7 +2,7 @@
 # Docker Engine + cAdvisor + Prometheus Monitoring Lab
 
 This project documents a simple monitoring lab where I enabled Docker Engine metrics, deployed cAdvisor for container metrics, and scraped both with Prometheus on an Ubuntu host.
-The write-up for this project can be found [here](https://dteimuno.medium.com/installing-docker-on-local-machine-enabling-prometheus-monitoring-of-docker-containers-d3cf4ee42905)
+The write-up for this project can be found here: https://dteimuno.medium.com/installing-docker-on-local-machine-enabling-prometheus-monitoring-of-docker-containers-d3cf4ee42905
 The goal was to learn monitoring step by step before scaling the setup to multiple Docker Swarm nodes.
 
 ---
